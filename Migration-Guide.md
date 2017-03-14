@@ -5,7 +5,7 @@
 **How to detect that it needs migration**
 
 * when the output columns are (seq, id1, id2, cost)
-* when your `pgr_bdAstar` ends with two boolean values
+* when the `pgr_bdAstar` ends with two boolean values
 * when the inner query columns need casting
 
 **What to do**
