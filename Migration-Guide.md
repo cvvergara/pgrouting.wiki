@@ -77,3 +77,25 @@ FROM pgr_boykovKolmogorov(
     6, 11
 );
 ```
+
+
+
+
+
+# Others
+
+### pgr_pointToId
+
+
+Availability: 2.0.x
+Deprecated: 2.1.0
+
+**what to do**
+
+given 'my_table' with the columns (gid, my_point_geom)
+
+```
+SELECT gid AS id
+FROM  my_table
+WHERE ST_Equals( my_point_geom, ST_SetSRID(ST_Point(-71.1043443253471, 42.3150676015829),4326))
+```
