@@ -1,7 +1,84 @@
-## General working steps:
+# Making compilation faster
 
-This guideline is written using linux commands.
+The compilation is slowed down when having an `#include "file.h"` directive on an ".h" or ".hpp" when the `file.h` defines a class or structure, if there is no data created with the class or structure defined in "file.h"
 
+In pgRouting C & C++ code use C structures in order to compile due to PostgreSQL been linked with pgRouting's code.
+
+Basically the changes that need to be done are:
+On a header file (.h/.hpp):
+Change
+```
+#include "c_types/matrix_cell_t.h"
+```
+to:
+```
+typedef struct Matrix_cell_t Matrix_cell_t;
+```
+On a code file (.c/.cpp) where needed
+Add the line:
+```
+#include "c_types/matrix_cell_t.h"
+```
+
+List of related files/issues:
+
+| file | issue |
+|----|---|
+include/c_types/column_info_t.h
+include/c_types/contracted_rt.h
+include/c_types/coordinate_t.h
+include/c_types/delauny_t.h
+include/c_types/general_path_element_t.h
+include/c_types/geom_text_rt.h
+include/c_types/graph_enum.h
+include/c_types/line_graph_full_rt.h
+include/c_types/line_graph_rt.h
+include/c_types/matrix_cell_t.h
+include/c_types/pgr_basic_edge_t.h
+include/c_types/pgr_bipartite_rt.h
+include/c_types/pgr_boyer_t.h
+include/c_types/pgr_combination_t.h
+include/c_types/pgr_components_rt.h
+include/c_types/pgr_costFlow_t.h
+include/c_types/pgr_edge_t.h
+include/c_types/pgr_edge_xy_t.h
+include/c_types/pgr_flow_t.h
+include/c_types/pgr_ltdtree_rt.h
+include/c_types/pgr_makeConnected_t.h
+include/c_types/pgr_mst_rt.h
+include/c_types/pgr_point_t.h
+include/c_types/pgr_prim_rt.h
+include/c_types/pgr_randomSpanningTree_t.h
+include/c_types/pgr_stoerWagner_t.h
+include/c_types/pgr_topologicalSort_t.h
+include/c_types/pgr_vertex_color_rt.h
+include/c_types/pickDeliver/general_vehicle_orders_t.h
+include/c_types/pickDeliver/pickDeliveryOrders_t.h
+include/c_types/pickDeliver/vehicle_t.h
+include/c_types/point_on_edge_t.h
+include/c_types/restriction_t.h
+include/c_types/routes_t.h
+include/c_types/transitiveClosure_rt.h
+include/c_types/trsp/trsp.h
+include/c_types/trsp_types.h
+
+# General working steps:
+
+- Choose the issue that you are planning to solve
+- State in the issue that is your plan to solve the issue
+- Work on the issue
+- After the first commit where you change the file that has the struct
+  - make a pull request to `develop` branch as a `Draft`
+  - mentioning the issue you are going to solve
+- After making all adjustments to the code
+  - commit them and push 
+  - verify the actions work
+  - Remove the `Draft` state
+
+
+# Detailed process
+
+This guideline is written using Unix commands.
 
 ## Create a fork
 To develop is better to do it in your own fork, so first you need to
@@ -40,6 +117,7 @@ the last message will have the:
 You are in 'detached HEAD' state ....
 ```
 ## The issues are related to the files in this directory
+
 https://github.com/pgRouting/pgrouting/blob/develop/include/c_types/
 
 From the file:
