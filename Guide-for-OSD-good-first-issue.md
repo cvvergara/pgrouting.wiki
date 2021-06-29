@@ -122,7 +122,7 @@ Change from:
 #endif
 ```
 
-to:
+by keeping only the second line above, change to:
 
 ```
         funcctx->max_calls = result_count;
@@ -130,8 +130,8 @@ to:
 
 Add the change and commit
 ```
-git add include/c_types/matrix_cell_t.h
-git commit -m '[c_gypes] fixing matrix_cell_t.h'
+git add src/allpairs/floydWarshall.c
+git add src/allpairs/johnson.c
 ```
 
 ## The compiler is your best friend
