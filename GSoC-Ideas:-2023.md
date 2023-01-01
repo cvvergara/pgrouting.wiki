@@ -72,7 +72,11 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 
 | # | Title | Duration | Description
 |---|-----|---|-----|
-|1| TBD | 175/350 hours |[TBD](#details-of-idea-1)
+|1| `pgr_KSP` => `pgr_yen` | 175 hours |[Rename and add Overloads](#details-of-idea-1)
+|2| `pgr_withPointsKSP` => `pgr_yen_withPoints` | 175 hours |[Rename and add Overloads](#details-of-idea-2)
+|3| `pgr_turnRestrictedPath` -> `pgr_Yen_trsp` | 175 hours |[Rename and add Overloads](#details-of-idea-3)
+
+
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
 
@@ -180,4 +184,53 @@ The section must contain the links to the 5 issues and to the pull request
 
 ## Details of idea 1
 
-TBD
+Difficulty: Medium
+
+* `pgr_KSP` => `pgr_yen`
+  * deprecate `pgr_KSP`
+* Have `pgr_yen` with all overloads:
+  * one to one
+  * one to many
+  * many to one
+  * many to many
+  * combinations
+* Return columns on all overloads:
+  `seq, path_id, path_seq, start_vid, end_vid, node, edge, cost, agg_cost`
+* pgTap test equivalence with `pgr_dijkstra` when `K = 1`
+* Documentation of the new function
+* Documentation on how to migrate to the new function
+
+
+## Details of idea 2
+
+Difficulty: Medium
+
+* `pgr_withPointsKSP` => `pgr_yen_WithPoints`
+* Have `pgr_yen_WithPoints` with all overloads:
+  * one to one
+  * one to many
+  * many to one
+  * many to many
+  * combinations
+* Return columns on all overloads:
+  `seq, path_id, path_seq, start_vid, end_vid, node, edge, cost, agg_cost`
+* pgTap test equivalence with `pgr_withPoints` when `K = 1` and the points are actual vertices on the graph
+* Documentation of the new function
+* Documentation on how to migrate to the new function
+
+## Details of idea 2
+
+Difficulty: Medium
+
+* `pgr_turnRestrictedPath` => `pgr_Yen_trsp`
+* Have `pgr_Yen_trsp` with all overloads:
+  * one to one
+  * one to many
+  * many to one
+  * many to many
+  * combinations
+* Return columns on all overloads:
+  `seq, path_id, path_seq, start_vid, end_vid, node, edge, cost, agg_cost`
+* pgTap test equivalence with suitable function (when `K = 1` and the points are actual vertices on the graph)
+* Documentation of the new function
+* Documentation on how to migrate to the new function
