@@ -75,7 +75,8 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 |1| `pgr_KSP` => `pgr_yen` | 175 hours |[Rename and add Overloads](#details-of-idea-1)
 |2| `pgr_withPointsKSP` => `pgr_yen_withPoints` | 175 hours |[Rename and add Overloads](#details-of-idea-2)
 |3| `pgr_turnRestrictedPath` -> `pgr_Yen_trsp` | 175 hours |[Rename and add Overloads](#details-of-idea-3)
-
+|3| `pgr_drivingDistance` -> `pgr_dijkstraDD` | 175 hours |[Rename and Overloads](#details-of-idea-4)
+|3| `pgr_withPointsDD` | 175 hours |[Overloads](#details-of-idea-5)
 
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
@@ -218,7 +219,7 @@ Difficulty: Medium
 * Documentation of the new function
 * Documentation on how to migrate to the new function
 
-## Details of idea 2
+## Details of idea 3
 
 Difficulty: Medium
 
@@ -233,4 +234,33 @@ Difficulty: Medium
   `seq, path_id, path_seq, start_vid, end_vid, node, edge, cost, agg_cost`
 * pgTap test equivalence with suitable function (when `K = 1` and the points are actual vertices on the graph)
 * Documentation of the new function
+* Documentation on how to migrate to the new function
+
+## Details of idea 4
+
+Difficulty: Medium
+
+* `pgr_drivingDistance` => `pgr_dijkstraDD`
+* Have `pgr_dijkstraDD` with all overloads:
+  * single vertex
+  * multiple vertices
+* Return columns on all overloads:
+  * `seq, depth, start_vid, node, edge, cost, agg_cost`
+  * See [pgr_primDD](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+* pgTap test equivalence with suitable function.
+* Documentation of the new function.
+* Documentation on how to migrate to the new function
+
+## Details of idea 5
+
+Difficulty: Medium
+
+* Have `pgr_withPointsDD` with all overloads:
+  * single vertex
+  * multiple vertices
+* Return columns on all overloads:
+  * `seq, depth, start_vid, node, edge, cost, agg_cost`
+  * See [pgr_primDD](https://docs.pgrouting.org/dev/en/pgr_primDD.html)
+* pgTap test equivalence with suitable function 
+* Documentation
 * Documentation on how to migrate to the new function
