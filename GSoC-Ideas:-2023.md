@@ -75,8 +75,8 @@ To give you an idea about possible pgRouting GSoC **ideas** that can be worked u
 |1| `pgr_KSP` => `pgr_yen` | 175 hours |[Rename and add Overloads](#details-of-idea-1)
 |2| `pgr_withPointsKSP` => `pgr_yen_withPoints` | 175 hours |[Rename and add Overloads](#details-of-idea-2)
 |3| `pgr_turnRestrictedPath` -> `pgr_Yen_trsp` | 175 hours |[Rename and add Overloads](#details-of-idea-3)
-|3| `pgr_drivingDistance` -> `pgr_dijkstraDD` | 175 hours |[Rename and Overloads](#details-of-idea-4)
-|3| `pgr_withPointsDD` | 175 hours |[Overloads](#details-of-idea-5)
+|4| `pgr_drivingDistance` -> `pgr_dijkstraDD` | 175 hours |[Rename and Overloads](#details-of-idea-4)
+|5| `pgr_withPointsDD` | 175 hours |[Overloads](#details-of-idea-5)
 
 
 **Other ideas?** We are always interested in other ideas that potential students want to present. So please don't be shy, contact the pgrouting-dev mailing list and introduce yourself and your idea.
