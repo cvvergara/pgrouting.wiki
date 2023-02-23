@@ -20,9 +20,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | cvvergara | Vicky Vergara | YES |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
-| drnextgis | |https://github.com/pgRouting/pgrouting/pull/38 |
-| | | https://github.com/pgRouting/pgrouting/pull/39 |
-| | | https://github.com/pgRouting/pgrouting/pull/50 |
+| drnextgis | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+|
 | guest | | |
 | Illedran | Andrea Nardelli | |
 | J Kishore kumar | | |
@@ -90,4 +88,19 @@ root
 Stephen Woodbridge
 Vicky Vergara
 ```
+
+"Small" contributions made by the remaining contributors:
+
+## guest
+user:guest Wed May 23 02:29:36 2007 +0000
+ README.routing | 1 +
+ 1 file changed, 1 insertion(+)
+
+user:guest Wed May 23 02:19:39 2007 +0000
+ README.routing | 1 -
+ 1 file changed, 1 deletion(-)
+
+user:guest Wed May 23 01:56:07 2007 +0000
+ README.routing | 1 +
+ 1 file changed, 1 insertion(+)
 
