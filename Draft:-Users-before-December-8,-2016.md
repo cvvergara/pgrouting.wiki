@@ -12,7 +12,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | = | | YES |
 | Aaron W. Swenson | | YES |
 | Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse+is%3Amerged+) |
-| anton | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aantonpa++is%3Amerged+) and he wrote/fixed the [License](https://github.com/antonpa/pgrouting/commits/b58825dc0fbb66061cee1b08adbac51c09eb557a/COPYING)|
+| anton | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aantonpa++is%3Amerged+) and he wrote/fixed the [License](https://github.com/antonpa/pgrouting/commits/b58825dc0fbb66061cee1b08adbac51c09eb557a/COPYING), also (Inactive) PSC during the change|
 | Bas Couwenberg | | YES |
 | Clemens Werther | Clemens Werther| [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
 | m3th0s |Clemens Werther | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
