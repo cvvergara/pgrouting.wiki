@@ -7,7 +7,7 @@ git log --pretty="format:user:%an date:%ad" --name-only --encoding=UTF-8 --befor
 grep user contributors.txt | \                                                                                          
 awk -F"date" '{print $1}' names.txt | sort | uniq
 ```
-| name | same as | Contributed After |
+| name | same as | Contributed After / PRs |
 |---|---|---|
 | = | | YES |
 | $R0h!tH | Rohith Reddy | YES |
@@ -16,11 +16,13 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Andrea Nardelli | | |
 | anton | | |
 | Bas Couwenberg | | YES |
-| Clemens Werther | | |
+| Clemens Werther | | https://github.com/pgRouting/pgrouting/pull/265 |
 | cvvergara | Vicky Vergara | YES |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
-| drnextgis | | |
+| drnextgis | |https://github.com/pgRouting/pgrouting/pull/38 |
+| | | https://github.com/pgRouting/pgrouting/pull/39 |
+| | | https://github.com/pgRouting/pgrouting/pull/50 |
 | guest | | |
 | Illedran | Andrea Nardelli | |
 | J Kishore kumar | | |
@@ -88,3 +90,4 @@ root
 Stephen Woodbridge
 Vicky Vergara
 ```
+
