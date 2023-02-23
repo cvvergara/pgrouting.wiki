@@ -37,7 +37,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Mohammed Zia | | |
 | nbrinckm | | |
 | (no author) | | |
-| Omar | | |
+| Omar | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aopessoa+is%3Amerged+) |
 | petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp+is%3Amerged+) |
 | Regina Obe | Regina Obe | YES |
 | robe2 |Regina Obe | YES |
@@ -45,8 +45,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Rohith Reddy |Rohith Reddy | YES |
 | root | | YES |
 | sanak |Ko Nagase | |
-| Sandro Santilli | | |
-| Stephen Mather | | |
+| Sandro Santilli | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Astrk+is%3Amerged+)|
+| Stephen Mather | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asmathermather+is%3Amerged+)|
 | Stephen Woodbridge | | YES |
 | takubo | | [Conributions](#takubo)|
 | The Gitter Badger | | |
