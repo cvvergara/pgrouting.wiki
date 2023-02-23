@@ -27,7 +27,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Jonathan Wakely | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Ajwakely) |
 | J Smith | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adark-panda+is%3Amerged+)|
 | kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky+is%3Amerged+)|
-| Kirill Müller | | |
+| Kirill Müller | | [PRs](https://github.com/pgRouting/pgrouting/pull/242)|
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Ko Nagase | Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+)|
 | m3th0s |Clemens Werther | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
