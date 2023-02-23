@@ -49,7 +49,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Stephen Mather | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asmathermather+is%3Amerged+)|
 | Stephen Woodbridge | | YES |
 | takubo | | [Conributions](#takubo)|
-| The Gitter Badger | | |
+| The Gitter Badger | | [Conributions](#gitter-badger)|
 | Vadim Zhukov | | |
 | Varod | | |
 | vicky |Vicky Vergara | YES |
@@ -168,3 +168,9 @@ user:(no author) Wed May 23 02:01:32 2007 +0000
  1 file changed, 1 deletion(-)
 ```
 
+## gitter badger
+```
+user:The Gitter Badger Wed Feb 25 13:39:16 2015 +0000
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)
+```
