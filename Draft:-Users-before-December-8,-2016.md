@@ -22,7 +22,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Daniel Kastl | | YES |
 | drnextgis | | |
 | guest | | |
-| Illedran | | |
+| Illedran | Andrea Nardelli | |
 | J Kishore kumar | | |
 | Jonathan Wakely | | |
 | J Smith | | |
