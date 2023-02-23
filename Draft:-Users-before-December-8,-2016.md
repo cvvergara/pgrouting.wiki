@@ -36,7 +36,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | michael skinner | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Amskinna++is%3Amerged+)|
 | Mohammed Zia | |[PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Azia-++is%3Amerged+)|
 | nbrinckm | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Anbrinckm++is%3Amerged+)|
-| (no author) | | |
+| (no author) | | [contributions](#no-author)|
 | Omar | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aopessoa+is%3Amerged+) |
 | petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp+is%3Amerged+) |
 | Regina Obe | Regina Obe | YES |
@@ -149,5 +149,22 @@ user:takubo Sun Jan 13 08:28:52 2008 +0000
  12 files changed, 85 insertions(+), 88 deletions(-)
 ```
 
+## No author
+```
+user:(no author) Wed May 23 02:14:02 2007 +0000
+ README.routing | 1 +
+ 1 file changed, 1 insertion(+)
 
+user:(no author) Wed May 23 02:06:13 2007 +0000
+ README.routing | 1 -
+ 1 file changed, 1 deletion(-)
+
+user:(no author) Wed May 23 02:05:07 2007 +0000
+ README.routing | 1 +
+ 1 file changed, 1 insertion(+)
+
+user:(no author) Wed May 23 02:01:32 2007 +0000
+ README.routing | 1 -
+ 1 file changed, 1 deletion(-)
+```
 
