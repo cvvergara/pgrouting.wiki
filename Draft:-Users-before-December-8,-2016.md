@@ -25,7 +25,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Jonathan Wakely | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Ajwakely) |
-| J Smith | | |
+| J Smith | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adark-panda+is%3Amerged+)|
 | kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky+is%3Amerged+)|
 | Kirill Müller | | |
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
