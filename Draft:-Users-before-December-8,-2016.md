@@ -12,19 +12,19 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | = | | YES |
 | $R0h!tH | Rohith Reddy | YES |
 | Aaron W. Swenson | | YES |
-| Alec Gosse | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse |
+| Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse) |
 | Andrea Nardelli | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | anton | | |
 | Bas Couwenberg | | YES |
-| Clemens Werther | | https://github.com/pgRouting/pgrouting/pull/265 |
+| Clemens Werther | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman) |
 | cvvergara | Vicky Vergara | YES |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
-| drnextgis | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+|
+| drnextgis | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis)|
 | guest | | [Conributions](#guest)|
 | Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
-| Jonathan Wakely | | |
+| Jonathan Wakely | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Ajwakely) |
 | J Smith | | |
 | kiorky | | |
 | Kirill Müller | | |
@@ -38,7 +38,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | nbrinckm | | |
 | (no author) | | |
 | Omar | | |
-| petebp | | |
+| petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp) |
 | Regina Obe | Regina Obe | YES |
 | robe2 |Regina Obe | YES |
 | rohith | Rohith Reddy| YES |
