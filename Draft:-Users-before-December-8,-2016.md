@@ -18,8 +18,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Bas Couwenberg | | YES |
 | Clemens Werther | | |
 | cvvergara | Vicky Vergara | YES |
-| daniel | | |
-| Daniel Kastl | | YES |
+| daniel |Daniel Kastl | YES |
+| Daniel Kastl |Daniel Kastl | YES |
 | drnextgis | | |
 | guest | | |
 | Illedran | Andrea Nardelli | |
