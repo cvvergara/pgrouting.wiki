@@ -55,7 +55,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | vicky |Vicky Vergara | YES |
 | vicky vergara |Vicky Vergara | YES |
 | Vicky Vergara |Vicky Vergara | YES |
-| Vincent Picavet | | |
+| Vincent Picavet | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Avpicavet+is%3Amerged+) |
 | yobiSource | | |
 | zibon | | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 
