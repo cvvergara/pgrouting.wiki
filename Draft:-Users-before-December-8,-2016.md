@@ -1,7 +1,7 @@
 The [CONTRIBUTING.md](https://github.com/pgRouting/pgrouting/blob/main/https://github.com/pgRouting/pgrouting/blob/main/CONTRIBUTING.md)
 Was created on December 8, 2016 on [this commit](https://github.com/pgRouting/pgrouting/commit/34b933f144cf6cab04de7055c7bc404590c8f6f1)
 
-The following command gives the following result
+The following command gives the following result (left column)
 ```
 git log --pretty="format:user:%an date:%ad" --name-only --encoding=UTF-8 --before="2016-12-08" | \                      
 grep user contributors.txt | \                                                                                          
@@ -10,29 +10,26 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | name | same as | Contributed After / PRs |
 |---|---|---|
 | = | | YES |
-| $R0h!tH | Rohith Reddy | YES |
 | Aaron W. Swenson | | YES |
 | Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse+is%3Amerged+) |
-| Andrea Nardelli | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | anton | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aantonpa++is%3Amerged+) and he wrote/fixed the [License](https://github.com/antonpa/pgrouting/commits/b58825dc0fbb66061cee1b08adbac51c09eb557a/COPYING)|
 | Bas Couwenberg | | YES |
 | Clemens Werther | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
-| cvvergara | Vicky Vergara | YES |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
 | drnextgis | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+is%3Amerged+)|
 | guest | | [Conributions](#guest)|
 | Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
-| J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
+| Andrea Nardelli | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | Jonathan Wakely | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Ajwakely) |
 | J Smith | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adark-panda+is%3Amerged+)|
 | kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky+is%3Amerged+)|
 | Kirill Müller | | [PRs](https://github.com/pgRouting/pgrouting/pull/242)|
+| J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Ko Nagase | Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+)|
 | m3th0s |Clemens Werther | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
 | manikanta-kondeti | |[GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
-| mapas de vicky | Vicky Vergara| YES |
 | michael skinner | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Amskinna++is%3Amerged+)|
 | Mohammed Zia | |[PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Azia-++is%3Amerged+)|
 | nbrinckm | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Anbrinckm++is%3Amerged+)|
@@ -41,6 +38,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp+is%3Amerged+) |
 | Regina Obe | Regina Obe | YES |
 | robe2 |Regina Obe | YES |
+| $R0h!tH | Rohith Reddy | YES |
 | rohith | Rohith Reddy| YES |
 | Rohith Reddy |Rohith Reddy | YES |
 | root | | YES |
@@ -52,6 +50,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | The Gitter Badger | | [Conributions](#gitter-badger)|
 | Vadim Zhukov | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Agrayed+is%3Amerged+) |
 | Varod | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Avalvin1+is%3Amerged+)|
+| cvvergara | Vicky Vergara | YES |
+| mapas de vicky | Vicky Vergara| YES |
 | vicky |Vicky Vergara | YES |
 | vicky vergara |Vicky Vergara | YES |
 | Vicky Vergara |Vicky Vergara | YES |
