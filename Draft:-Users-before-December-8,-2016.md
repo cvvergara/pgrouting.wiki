@@ -29,13 +29,13 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky+is%3Amerged+)|
 | Kirill Müller | | |
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
-| Ko Nagase | Ko Nagase | |
+| Ko Nagase | Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+)|
 | m3th0s | | |
 | manikanta-kondeti | |[GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | mapas de vicky | Vicky Vergara| YES |
 | michael skinner | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Amskinna++is%3Amerged+)|
 | Mohammed Zia | |[PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Azia-++is%3Amerged+)|
-| nbrinckm | | |
+| nbrinckm | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Anbrinckm++is%3Amerged+)|
 | (no author) | | |
 | Omar | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aopessoa+is%3Amerged+) |
 | petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp+is%3Amerged+) |
@@ -44,7 +44,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | rohith | Rohith Reddy| YES |
 | Rohith Reddy |Rohith Reddy | YES |
 | root | | YES |
-| sanak |Ko Nagase | |
+| sanak |Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+) |
 | Sandro Santilli | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Astrk+is%3Amerged+)|
 | Stephen Mather | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asmathermather+is%3Amerged+)|
 | Stephen Woodbridge | | YES |
@@ -148,3 +148,6 @@ user:takubo Sun Jan 13 08:28:52 2008 +0000
  extra/tsp/src/CMakeLists.txt              | 22 +++-------------------
  12 files changed, 85 insertions(+), 88 deletions(-)
 ```
+
+
+
