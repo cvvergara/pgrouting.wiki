@@ -50,7 +50,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Stephen Woodbridge | | YES |
 | takubo | | [Conributions](#takubo)|
 | The Gitter Badger | | [Conributions](#gitter-badger)|
-| Vadim Zhukov | | |
+| Vadim Zhukov | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Agrayed+is%3Amerged+) |
 | Varod | | |
 | vicky |Vicky Vergara | YES |
 | vicky vergara |Vicky Vergara | YES |
