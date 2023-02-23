@@ -51,7 +51,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | takubo | | [Conributions](#takubo)|
 | The Gitter Badger | | [Conributions](#gitter-badger)|
 | Vadim Zhukov | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Agrayed+is%3Amerged+) |
-| Varod | | |
+| Varod | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Avalvin1+is%3Amerged+)|
 | vicky |Vicky Vergara | YES |
 | vicky vergara |Vicky Vergara | YES |
 | Vicky Vergara |Vicky Vergara | YES |
