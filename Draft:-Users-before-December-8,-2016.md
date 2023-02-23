@@ -9,17 +9,17 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 ```
 | name | same as | Contributed After |
 |---|---|---|
-| = | | |
-| $R0h!tH | | |
-| Aaron W. Swenson | | |
+| = | | YES |
+| $R0h!tH | Rohith Reddy | YES |
+| Aaron W. Swenson | | YES |
 | Alec Gosse | | |
 | Andrea Nardelli | | |
 | anton | | |
-| Bas Couwenberg | | |
+| Bas Couwenberg | | YES |
 | Clemens Werther | | |
-| cvvergara | Vicky Vergara | |
+| cvvergara | Vicky Vergara | YES |
 | daniel | | |
-| Daniel Kastl | | |
+| Daniel Kastl | | YES |
 | drnextgis | | |
 | guest | | |
 | Illedran | | |
@@ -29,32 +29,32 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | kiorky | | |
 | Kirill Müller | | |
 | Kishore kumar J | | |
-| Ko Nagase | | |
+| Ko Nagase | Ko Nagase | |
 | m3th0s | | |
 | manikanta-kondeti | | |
-| mapas de vicky | | |
+| mapas de vicky | Vicky Vergara| YES |
 | michael skinner | | |
 | Mohammed Zia | | |
 | nbrinckm | | |
 | (no author) | | |
 | Omar | | |
 | petebp | | |
-| Regina Obe | | |
-| robe2 | | |
-| rohith | | |
-| Rohith Reddy | | |
-| root | | |
-| sanak | | |
+| Regina Obe | Regina Obe | YES |
+| robe2 |Regina Obe | YES |
+| rohith | Rohith Reddy| YES |
+| Rohith Reddy |Rohith Reddy | YES |
+| root | | YES |
+| sanak |Ko Nagase | |
 | Sandro Santilli | | |
 | Stephen Mather | | |
-| Stephen Woodbridge | | |
+| Stephen Woodbridge | | YES |
 | takubo | | |
 | The Gitter Badger | | |
 | Vadim Zhukov | | |
 | Varod | | |
-| vicky |Vicky Vergara | |
-| vicky vergara |Vicky Vergara | |
-| Vicky Vergara |Vicky Vergara | |
+| vicky |Vicky Vergara | YES |
+| vicky vergara |Vicky Vergara | YES |
+| Vicky Vergara |Vicky Vergara | YES |
 | Vincent Picavet | | |
 | yobiSource | | |
 | zibon | | |
@@ -62,7 +62,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 
 To get the contributors that also contributed after the Contribution agreement was created:
 
-```git log --pretty="format:user:%an" --name-only --encoding=UTF-8 --before="2016-12-08" | \                               
+```
+git log --pretty="format:user:%an" --name-only --encoding=UTF-8 --before="2016-12-08" | \                               
 grep user | \                                                                                                           
 awk -F"user:" '{print $2}' | sort | uniq > before.txt                                                                   
                                                                                                                         
