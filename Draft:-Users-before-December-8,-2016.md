@@ -12,21 +12,21 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | = | | YES |
 | $R0h!tH | Rohith Reddy | YES |
 | Aaron W. Swenson | | YES |
-| Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse) |
+| Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse+is%3Amerged+) |
 | Andrea Nardelli | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | anton | | |
 | Bas Couwenberg | | YES |
-| Clemens Werther | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman) |
+| Clemens Werther | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
 | cvvergara | Vicky Vergara | YES |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
-| drnextgis | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis)|
+| drnextgis | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+is%3Amerged+)|
 | guest | | [Conributions](#guest)|
 | Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Jonathan Wakely | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Ajwakely) |
 | J Smith | | |
-| kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky)|
+| kiorky | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Akiorky+is%3Amerged+)|
 | Kirill Müller | | |
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Ko Nagase | Ko Nagase | |
@@ -38,7 +38,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | nbrinckm | | |
 | (no author) | | |
 | Omar | | |
-| petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp) |
+| petebp | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Apetebp+is%3Amerged+) |
 | Regina Obe | Regina Obe | YES |
 | robe2 |Regina Obe | YES |
 | rohith | Rohith Reddy| YES |
