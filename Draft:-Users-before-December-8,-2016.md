@@ -12,8 +12,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | = | | YES |
 | $R0h!tH | Rohith Reddy | YES |
 | Aaron W. Swenson | | YES |
-| Alec Gosse | | |
-| Andrea Nardelli | | |
+| Alec Gosse | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse |
+| Andrea Nardelli | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | anton | | |
 | Bas Couwenberg | | YES |
 | Clemens Werther | | https://github.com/pgRouting/pgrouting/pull/265 |
@@ -22,16 +22,16 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Daniel Kastl |Daniel Kastl | YES |
 | drnextgis | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+|
 | guest | | |
-| Illedran | Andrea Nardelli | |
-| J Kishore kumar | | |
+| Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
+| J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Jonathan Wakely | | |
 | J Smith | | |
 | kiorky | | |
 | Kirill Müller | | |
-| Kishore kumar J | | |
+| Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Ko Nagase | Ko Nagase | |
 | m3th0s | | |
-| manikanta-kondeti | | |
+| manikanta-kondeti | |[GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | mapas de vicky | Vicky Vergara| YES |
 | michael skinner | | |
 | Mohammed Zia | | |
@@ -92,6 +92,7 @@ Vicky Vergara
 "Small" contributions made by the remaining contributors:
 
 ## guest
+```
 user:guest Wed May 23 02:29:36 2007 +0000
  README.routing | 1 +
  1 file changed, 1 insertion(+)
@@ -103,4 +104,5 @@ user:guest Wed May 23 02:19:39 2007 +0000
 user:guest Wed May 23 01:56:07 2007 +0000
  README.routing | 1 +
  1 file changed, 1 insertion(+)
+```
 
