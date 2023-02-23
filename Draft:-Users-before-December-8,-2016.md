@@ -21,7 +21,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
 | drnextgis | | https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+|
-| guest | | |
+| guest | | [Conributions](#guest)|
 | Illedran | Andrea Nardelli | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Jonathan Wakely | | |
@@ -48,7 +48,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Sandro Santilli | | |
 | Stephen Mather | | |
 | Stephen Woodbridge | | YES |
-| takubo | | |
+| takubo | | [Conributions](#takubo)|
 | The Gitter Badger | | |
 | Vadim Zhukov | | |
 | Varod | | |
@@ -106,3 +106,45 @@ user:guest Wed May 23 01:56:07 2007 +0000
  1 file changed, 1 insertion(+)
 ```
 
+## takubo
+```
+user:takubo Tue Jul 29 00:27:38 2008 +0000
+ debian/changelog                                                              |  6 ++++++
+ debian/control                                                                | 13 ++++++-------
+ debian/postgresql-8.2-pgrouting.dirs                                          |  2 --
+ debian/postgresql-8.3-pgrouting.dirs                                          |  2 ++
+ debian/{postgresql-8.2-pgrouting.install => postgresql-8.3-pgrouting.install} |  2 +-
+ debian/rules                                                                  | 10 ++++++----
+ 6 files changed, 21 insertions(+), 14 deletions(-)
+
+user:takubo Mon Jan 14 23:02:48 2008 +0000
+ debian/README.Debian                    | 18 ++++++++++++++++++
+ debian/changelog                        |  6 ++++++
+ debian/compat                           |  1 +
+ debian/control                          | 23 +++++++++++++++++++++++
+ debian/copyright                        | 38 ++++++++++++++++++++++++++++++++++++++
+ debian/docs                             |  4 ++++
+ debian/postgresql-8.2-pgrouting.dirs    |  2 ++
+ debian/postgresql-8.2-pgrouting.install |  4 ++++
+ debian/rules                            | 94 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 9 files changed, 190 insertions(+)
+
+user:takubo Sun Jan 13 09:37:01 2008 +0000
+ autors.txt | 15 ---------------
+ 1 file changed, 15 deletions(-)
+
+user:takubo Sun Jan 13 08:28:52 2008 +0000
+ CMakeLists.txt                            | 69 +++++++++++++++++++++++++++++++++++++++++----------------------------
+ cmake/FindCGAL.cmake                      | 14 +++++++-------
+ cmake/FindGAUL.cmake                      | 25 ++++++++++++++++---------
+ core/CMakeLists.txt                       |  3 ++-
+ core/sql/CMakeLists.txt                   |  3 +++
+ core/src/CMakeLists.txt                   |  4 +++-
+ extra/driving_distance/CMakeLists.txt     |  2 +-
+ extra/driving_distance/sql/CMakeLists.txt |  3 +++
+ extra/driving_distance/src/CMakeLists.txt | 23 ++---------------------
+ extra/tsp/CMakeLists.txt                  |  2 +-
+ extra/tsp/sql/CMakeLists.txt              |  3 +++
+ extra/tsp/src/CMakeLists.txt              | 22 +++-------------------
+ 12 files changed, 85 insertions(+), 88 deletions(-)
+```
