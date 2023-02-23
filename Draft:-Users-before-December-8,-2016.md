@@ -33,8 +33,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | m3th0s | | |
 | manikanta-kondeti | |[GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | mapas de vicky | Vicky Vergara| YES |
-| michael skinner | | |
-| Mohammed Zia | | |
+| michael skinner | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Amskinna++is%3Amerged+)|
+| Mohammed Zia | |[PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Azia-++is%3Amerged+)|
 | nbrinckm | | |
 | (no author) | | |
 | Omar | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aopessoa+is%3Amerged+) |
