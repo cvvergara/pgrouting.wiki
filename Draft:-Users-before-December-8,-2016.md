@@ -14,7 +14,8 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Alec Gosse | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Acgosse+is%3Amerged+) |
 | anton | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aantonpa++is%3Amerged+) and he wrote/fixed the [License](https://github.com/antonpa/pgrouting/commits/b58825dc0fbb66061cee1b08adbac51c09eb557a/COPYING)|
 | Bas Couwenberg | | YES |
-| Clemens Werther | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
+| Clemens Werther | Clemens Werther| [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
+| m3th0s |Clemens Werther | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
 | daniel |Daniel Kastl | YES |
 | Daniel Kastl |Daniel Kastl | YES |
 | drnextgis | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Adrnextgis+is%3Amerged+)|
@@ -28,7 +29,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | J Kishore kumar | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Kishore kumar J | J Kishore kumar| [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 | Ko Nagase | Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+)|
-| m3th0s |Clemens Werther | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Aclashman+is%3Amerged+) |
+| sanak |Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+) |
 | manikanta-kondeti | |[GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code) |
 | michael skinner | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Amskinna++is%3Amerged+)|
 | Mohammed Zia | |[PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Azia-++is%3Amerged+)|
@@ -42,7 +43,6 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | rohith | Rohith Reddy| YES |
 | Rohith Reddy |Rohith Reddy | YES |
 | root | | YES |
-| sanak |Ko Nagase | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asanak++is%3Amerged+) |
 | Sandro Santilli | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Astrk+is%3Amerged+)|
 | Stephen Mather | | [PRs](https://github.com/pgRouting/pgrouting/pulls?q=is%3Apr+author%3Asmathermather+is%3Amerged+)|
 | Stephen Woodbridge | | YES |
