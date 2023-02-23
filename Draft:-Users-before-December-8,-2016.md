@@ -57,7 +57,7 @@ awk -F"date" '{print $1}' names.txt | sort | uniq
 | Vicky Vergara |Vicky Vergara | YES |
 | Vincent Picavet | | |
 | yobiSource | | |
-| zibon | | |
+| zibon | | [GSoC student](https://github.com/pgRouting/pgrouting/wiki/Google-Summer-of-Code)|
 
 
 To get the contributors that also contributed after the Contribution agreement was created:
